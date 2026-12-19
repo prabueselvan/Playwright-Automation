@@ -1,4 +1,5 @@
 # Playwright Automation
+![Playwright Tests](https://github.com/prabueselvan/Playwright-Automation/actions/workflows/playwright.yml/badge.svg)
 
 End-to-end UI tests written with [Playwright](https://playwright.dev/) against [Swag Labs](https://www.saucedemo.com), a public demo shop.
 
