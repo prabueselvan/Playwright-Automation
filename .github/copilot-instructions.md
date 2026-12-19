@@ -1,0 +1,4 @@
+- Import test and expect from tests/fixtures/test
+- Reuse page objects in tests/pages; do not repeat locators in tests
+- Write tests in JavaScript
+- Keep assertions in the test file
